@@ -7,6 +7,6 @@
 
 # **Quality of life**
 
-# **Structures**
+# **Structures / Blocks**
 
 # **Performance**
