@@ -1,12 +1,65 @@
 # **Mobs**
-[AdventureZ - Curseforge](https://www.curseforge.com/minecraft/mc-mods/adventurez)
-
+* [AdventureZ - Mobs - Bosses](https://www.curseforge.com/minecraft/mc-mods/adventurez)
+* [Guard Villagers - Mobs - Villagers](https://www.curseforge.com/minecraft/mc-mods/guard-villagers-fabric)
+* [More Villagers - Mobs - Villagers](https://www.curseforge.com/minecraft/mc-mods/more-villagers-fabric)
+* [Naturalist - Mobs - Animals](https://www.curseforge.com/minecraft/mc-mods/naturalist)
 # **Weapons / Armors**
-
+* [Dragon Loot - Weapon & armor](https://www.curseforge.com/minecraft/mc-mods/dragonloot)
+* [MC Dungeon Armors - Armors](https://www.curseforge.com/minecraft/mc-mods/mcda)
+* [MC Dungeon Weapons - Weapons](https://www.curseforge.com/minecraft/mc-mods/mcdw)
+# **Gameplay mechanic**
+* [Better Combat - Combat](https://www.curseforge.com/minecraft/mc-mods/better-combat-by-daedelus)
+* [PlayerEX - RPG attributes](https://www.curseforge.com/minecraft/mc-mods/playerex)
+* [You're in Grave Danger - Grave](https://www.curseforge.com/minecraft/mc-mods/youre-in-grave-danger)
 # **Visual / Audio**
-
+* [Boosted Brightness - Full bright](https://www.curseforge.com/minecraft/mc-mods/boosted-brightness)
+* [LambdaBetterGrass - Grass texture](https://www.curseforge.com/minecraft/mc-mods/lambdabettergrass)
+* [LambDynamicLights - Dynamic light](https://www.curseforge.com/minecraft/mc-mods/lambdynamiclights)
+* [Medieval Music - Audio](https://www.curseforge.com/minecraft/mc-mods/medieval-music)
+* [Skin Layers 3D - Skin](https://www.curseforge.com/minecraft/mc-mods/skin-layers-3d)
+* [Visuality - Particles](https://www.curseforge.com/minecraft/mc-mods/visuality)
 # **Quality of life**
-
+* [AppleSkin - Saturation bar](https://www.curseforge.com/minecraft/mc-mods/appleskin)
+* [Charm - Vanilla+ mod](https://www.curseforge.com/minecraft/mc-mods/charm)
+* [Controlling - Keybinds](https://www.curseforge.com/minecraft/mc-mods/controlling)
+* [Inventory HUD+ - Inventory HUD](https://www.curseforge.com/minecraft/mc-mods/inventory-hud-forge)
+* [Jade - Info HUD](https://www.curseforge.com/minecraft/mc-mods/jade)
+* [Just Enough Items - Item viewing](https://www.curseforge.com/minecraft/mc-mods/jei)
+* [Just Enough Resource - JEI addon](https://www.curseforge.com/minecraft/mc-mods/just-enough-resources-jer)
+* [Light Overlay - Light level viewer](https://www.curseforge.com/minecraft/mc-mods/light-overlay)
+* [Mod Menu - New menu](https://minecraft.curseforge.com/projects/modmenu)
+* [Simple Backpack - Backpacks & bundles](https://www.curseforge.com/minecraft/mc-mods/simple-backpack-fabric)
+* [Villager Names - Villagers](https://www.curseforge.com/minecraft/mc-mods/villager-names)
+* [Xaero's Minimap - Minimap](https://www.curseforge.com/minecraft/mc-mods/xaeros-minimap)
+* [Xaero's World Map - World Map](https://www.curseforge.com/minecraft/mc-mods/xaeros-world-map)
+* [Zoomify - Zoom](https://www.curseforge.com/minecraft/mc-mods/zoomify)
 # **Structures / Blocks**
-
-# **Performance**
+* [ChoiceTheorem's Overhauled Village - Better Villages](https://www.curseforge.com/minecraft/mc-mods/choicetheorems-overhauled-village)
+* [Structory - More structures](https://www.curseforge.com/minecraft/mc-mods/structory)
+* [Supplementaries - Decorations](https://www.curseforge.com/minecraft/mc-mods/supplementaries)
+* [Twigs - More blocks](https://www.curseforge.com/minecraft/mc-mods/twigs)
+* [When Dungeons Arise - More structures](https://www.curseforge.com/minecraft/mc-mods/when-dungeons-arise-fabric)
+* [YUNG's Better Strongholds - Better Strongholds](https://www.curseforge.com/minecraft/mc-mods/yungs-better-strongholds-fabric)
+# **Performance / Textures**
+* [Animatica - Animated textures](https://www.curseforge.com/minecraft/mc-mods/animatica)
+* [CIT Resewn - MCPatcher's CIT](https://www.curseforge.com/minecraft/mc-mods/cit-resewn)
+* [Clumps - Performance](https://www.curseforge.com/minecraft/mc-mods/clumps)
+* [Continuity - Connected textures](https://www.curseforge.com/minecraft/mc-mods/continuity)
+* [Cull Leaves - Performance](https://www.curseforge.com/minecraft/mc-mods/cull-leaves)
+* [Custom Entity Models - Custom models](https://www.curseforge.com/minecraft/mc-mods/custom-entity-models-cem)
+* [Dynamic FPS - Performance](https://www.curseforge.com/minecraft/mc-mods/dynamic-fps)
+* [Enhanced Block Entities - Performance](https://www.curseforge.com/minecraft/mc-mods/enhanced-block-entities)
+* [Entity Culling - Performance](https://www.curseforge.com/minecraft/mc-mods/entityculling)
+* [Entity Texture Features - Textures](https://www.curseforge.com/minecraft/mc-mods/entity-texture-features-fabric)
+* [Fastload - Performance](https://www.curseforge.com/minecraft/mc-mods/fastload)
+* [FerritCore - Performance](https://www.curseforge.com/minecraft/mc-mods/ferritecore-fabric)
+* [Indium - Sodium addon](https://www.curseforge.com/minecraft/mc-mods/indium)
+* [Iris Shaders - Shaders](https://www.curseforge.com/minecraft/mc-mods/irisshaders)
+* [Krypton - Performance](https://www.curseforge.com/minecraft/mc-mods/krypton)
+* [LazyDFU - Performance](https://www.curseforge.com/minecraft/mc-mods/lazydfu)
+* [Lithium - Performance](https://www.curseforge.com/minecraft/mc-mods/lithium)
+* [Smooth Boot - Performance](https://www.curseforge.com/minecraft/mc-mods/smooth-boot)
+* [Sodium - Performance](https://www.curseforge.com/minecraft/mc-mods/sodium)
+* [Sodium Extra - Sodium addon](https://www.curseforge.com/minecraft/mc-mods/sodium-extra)
+* [Starlight - Performance](https://www.curseforge.com/minecraft/mc-mods/starlight)
+* [Transparent - Transparent textures](https://www.curseforge.com/minecraft/mc-mods/transparent)
