@@ -8,7 +8,7 @@ Recommended settings to make the game run smoothly.
 * VSync: off
 * Max framerate: unlimited
 * Graphic: fast
-* Clouds: 0ff
+* Clouds: off
 * Weather: fast
 * Leaves quality: fast
 * Particles: minimal
