@@ -1,4 +1,4 @@
-# Welcome to the Kryptoz World wiki!
+# Welcome to the [Kryptoz World](https://www.curseforge.com/minecraft/modpacks/kryptoz-world) wiki!
 ## Documentation
 * [Mods List](https://github.com/RDiamonds/Kryptoz-World/wiki/Mods-list)
 See all the mods available in Kryptoz World.
